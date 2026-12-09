@@ -51,4 +51,4 @@ Em **Settings › Pages**: *Deploy from a branch*, branch `main`, pasta `/ (root
 
 Para testar localmente: `python -m http.server 8000` na pasta e abrir `http://localhost:8000`.
 
-Site irmão: [Questões de Informática](https://gusta-franca7.github.io/questoes-informatica-site/).
+Site irmão: [Questões de Informática](https://gusta-franca7.github.io/questoes-informatica-concurso/).
