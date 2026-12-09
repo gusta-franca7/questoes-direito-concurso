@@ -19,7 +19,7 @@ Direito Constitucional, Direito Administrativo, Direito Penal, Direito Processua
 - **Exportar** (dentro do Simulado): baixa um caderno `.html` (imprimir ou salvar em PDF, com folha de respostas e gabarito comentado opcional) ou um `.json`, só com as questões dos filtros escolhidos
 - Desempenho por disciplina
 - Anotações por questão (apenas no computador)
-- **Caderno** por matéria: 100 páginas pautadas, salvas no navegador, com botão "Baixar PDF para imprimir"
+- **Caderno** por matéria ao lado das questões (no celular, abre pelo botão com ícone de caderno): 100 páginas pautadas, salvas no navegador, com botão "Baixar PDF para imprimir"
 - Modo claro e escuro
 
 Progresso e anotações ficam salvos no `localStorage` do navegador.
