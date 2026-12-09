@@ -1,8 +1,8 @@
 # Questões de Direito para Concursos
 
-Banco de 215 questões de Direito para concursos policiais (PC-MG, PC-PE, PC-DF, SEJUSP-MG, SEJUS-CE e Guarda Municipal):
+Banco de 315 questões de Direito para concursos policiais, de tribunal e do legislativo (PC-SP, PC-MG, PC-PE, PC-DF, PM-SP, PM-BA, TJ-SP, Câmara dos Deputados, SEJUSP-MG, SEJUS-CE e Guarda Municipal):
 
-- **182 questões de provas reais** (FGV, Cebraspe, Instituto AOCP e CPCON/UEPB), com gabarito oficial;
+- **282 questões de provas reais** (FGV, Cebraspe, Vunesp, IBFC, Instituto AOCP e CPCON/UEPB), com gabarito oficial;
 - **33 questões inéditas geradas por IA**, marcadas como "Inédita · gerada por IA".
 
 Cada questão traz a lei seca do dispositivo cobrado, observação de alteração legislativa quando existe e comentário.
@@ -28,7 +28,7 @@ Progresso e anotações ficam salvos no `localStorage` do navegador.
 | Arquivo | Conteúdo |
 |---|---|
 | `index.html` | O site inteiro (HTML, CSS e JavaScript, sem build) |
-| `questoes.json` | As 215 questões usadas pelo site |
+| `questoes.json` | As 315 questões usadas pelo site |
 
 ## Formato de cada questão
 
